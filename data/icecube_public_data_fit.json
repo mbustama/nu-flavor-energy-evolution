@@ -1,0 +1,101 @@
+{
+ "description": "The flavor composition fitted to IceCube's public data, one composition for all energies (the paper's Table F.1)",
+ "notes": [
+  "IceCube's public MESE showers and double cascades and its through-going tracks (IceTracks DR2), with two track thresholds and two ways of reading DR2's energy response. Best fit and 68% C.L. intervals.",
+  "IceCube's own best fit (Astrophys. J. 2025, MESE): (0.30, 0.37, 0.33)."
+ ],
+ "fits": {
+  "tracks above 20 TeV; DR2 response as released": {
+   "f_mu": {
+    "best": 0.158234,
+    "cl68": [
+     0.0,
+     0.277566
+    ]
+   },
+   "f_e": {
+    "best": 0.249245,
+    "cl68": [
+     0.0707004,
+     0.473322
+    ]
+   },
+   "f_tau": {
+    "best": 0.439385,
+    "cl68": [
+     0.0,
+     0.808784
+    ]
+   }
+  },
+  "tracks above 20 TeV; DR2 response interpolated between its true-energy bins": {
+   "f_mu": {
+    "best": 0.535762,
+    "cl68": [
+     0.267756,
+     0.810514
+    ]
+   },
+   "f_e": {
+    "best": 0.194553,
+    "cl68": [
+     0.0,
+     0.596453
+    ]
+   },
+   "f_tau": {
+    "best": 0.187252,
+    "cl68": [
+     0.0,
+     0.660325
+    ]
+   }
+  },
+  "tracks above 5 TeV; DR2 response as released": {
+   "f_e": {
+    "best": 0.271996,
+    "cl68": [
+     0.084119,
+     0.487979
+    ]
+   },
+   "f_mu": {
+    "best": 0.120082,
+    "cl68": [
+     0.0220122,
+     0.191825
+    ]
+   },
+   "f_tau": {
+    "best": 0.607869,
+    "cl68": [
+     0.368293,
+     0.80943
+    ]
+   }
+  },
+  "tracks above 5 TeV; DR2 response interpolated between its true-energy bins": {
+   "f_e": {
+    "best": 0.229834,
+    "cl68": [
+     0.0611564,
+     0.411736
+    ]
+   },
+   "f_mu": {
+    "best": 0.267283,
+    "cl68": [
+     0.158461,
+     0.346938
+    ]
+   },
+   "f_tau": {
+    "best": 0.505549,
+    "cl68": [
+     0.290015,
+     0.702512
+    ]
+   }
+  }
+ }
+}

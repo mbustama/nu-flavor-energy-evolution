@@ -1,0 +1,74 @@
+{
+ "description": "TAMBO: the tau neutrinos it would detect in 10 years, and what they add between 1 and 10 PeV (an estimate)",
+ "notes": [
+  "TAMBO's nu_tau aperture from the collaboration's letter (Nature Astronomy 2026, Fig. 3), times the flux. ours: the flux assumed in the paper; power_laws: other spectra for comparison.",
+  "added: the 68% half-widths of (f_e, f_mu, f_tau) at 1-10 PeV, per set, without and with TAMBO's expected tau neutrinos added (background free, the all-flavor flux in the decade held at its assumed value: an optimistic simplification)."
+ ],
+ "ours": {
+  "1-10 PeV": 0.9753169303524148,
+  "10-100 PeV": 0.42347350307999926,
+  "0.1-1 EeV": 0.04887988482193617,
+  "all (to 10 EeV)": 1.9288074200495318
+ },
+ "power_laws": {
+  "E^-2.37 (1.44e-18), hard": {
+   "1-10 PeV": 2.825124992174608,
+   "10-100 PeV": 2.619270355617128,
+   "0.1-1 EeV": 0.6468003085563102,
+   "all (to 10 EeV)": 6.929001692711679
+  }
+ },
+ "added": {
+  "icecube_km3net_gvd": {
+   "standard": [
+    0.22984422177646036,
+    0.16979704755484654,
+    0.2673685854561268
+   ],
+   "with TAMBO (ours, 0.98 nu_tau)": [
+    0.19729990718864296,
+    0.1592941373968148,
+    0.20776566878096903
+   ],
+   "with TAMBO (hard, 2.83 nu_tau)": [
+    0.17492569090951848,
+    0.15229219729146032,
+    0.15800003856516526
+   ]
+  },
+  "icecube_km3net_gvd_pone_gen2": {
+   "standard": [
+    0.1691083275070829,
+    0.12030242725064497,
+    0.20473236651438373
+   ],
+   "with TAMBO (ours, 0.98 nu_tau)": [
+    0.15308753858535928,
+    0.11450471991326448,
+    0.17335211031818473
+   ],
+   "with TAMBO (hard, 2.83 nu_tau)": [
+    0.13706674966363563,
+    0.10870701257588401,
+    0.1407263045714164
+   ]
+  },
+  "all_eight": {
+   "standard": [
+    0.07822336595151747,
+    0.04996217611617626,
+    0.09035399400185218
+   ],
+   "with TAMBO (ours, 0.98 nu_tau)": [
+    0.07552600850491342,
+    0.04996217611617626,
+    0.08733847294261471
+   ],
+   "with TAMBO (hard, 2.83 nu_tau)": [
+    0.07372777020717738,
+    0.04880026504370705,
+    0.08199912973843881
+   ]
+  }
+ }
+}

@@ -1,0 +1,394 @@
+{
+ "description": "Glashow showers: their number, neutrinos against antineutrinos, and what they add to the flavor composition",
+ "notes": [
+  "estimate: Glashow showers (nubar_e scattering on electrons near 6.3 PeV) between 1 and 10 PeV in 25 years of IceCube (MESE) and in each set; with proton-proton (nubar_e share at Earth 0.17, as our equal neutrino and antineutrino fluxes, 0.163) and proton-photon collisions (0.08; Liu, Song & Vincent 2023); the significance with which the Glashow count alone tells them apart if every Glashow shower were identified and the nu_e flux known (an upper bound); and how much assuming equal fluxes underestimates f_e at 1-10 PeV if the sources make neutrinos in proton-photon collisions.",
+  "without_glashow: the 68% half-width of each fraction per decade, with every response as in the paper and with the Glashow showers taken out (Asimov data and model). Pion decay at the sources, IceCube's broken power law.",
+  "Exposure: IceCube 25 years; KM3NeT (ARCA), Baikal-GVD, P-ONE, IceCube-Gen2, TRIDENT, NEON and HUNT 10 years each."
+ ],
+ "estimate": {
+  "icecube_mese_25yr_1_10PeV": {
+   "share_of_nue_showers": 0.2315948174158914,
+   "events_25yr": {
+    "nutau_cc": 0.773,
+    "nutau_nc": 0.758,
+    "nue_cc": 1.895,
+    "nue_nc": 0.617,
+    "nue_gr": 0.757,
+    "numu_cc": 0.029,
+    "numu_nc": 0.647
+   }
+  },
+  "our_nubar_e_share": 0.163188,
+  "sets": {
+   "icecube_km3net_gvd": {
+    "nue_showers": 11.4,
+    "glashow_showers": 2.64018,
+    "glashow_if_pgamma": 1.29431,
+    "sigma_pp_vs_pgamma_ideal": 1.03561
+   },
+   "icecube_km3net_gvd_pone_gen2": {
+    "nue_showers": 17.5,
+    "glashow_showers": 4.05291,
+    "glashow_if_pgamma": 1.98687,
+    "sigma_pp_vs_pgamma_ideal": 1.2831
+   },
+   "all_eight": {
+    "nue_showers": 78.9,
+    "glashow_showers": 18.2728,
+    "glashow_if_pgamma": 8.95795,
+    "sigma_pp_vs_pgamma_ideal": 2.72446
+   }
+  },
+  "underestimate_of_f_e_if_proton_photon": 0.0385316
+ },
+ "without_glashow": {
+  "icecube_km3net_gvd": {
+   "1-10 TeV": {
+    "f_e": {
+     "half_width_68_with": 0.5,
+     "half_width_68_without": 0.5
+    },
+    "f_mu": {
+     "half_width_68_with": 0.47526,
+     "half_width_68_without": 0.475446
+    },
+    "f_tau": {
+     "half_width_68_with": 0.5,
+     "half_width_68_without": 0.5
+    }
+   },
+   "10-100 TeV": {
+    "f_e": {
+     "half_width_68_with": 0.305203,
+     "half_width_68_without": 0.305247
+    },
+    "f_mu": {
+     "half_width_68_with": 0.111612,
+     "half_width_68_without": 0.111427
+    },
+    "f_tau": {
+     "half_width_68_with": 0.357979,
+     "half_width_68_without": 0.357931
+    }
+   },
+   "0.1-1 PeV": {
+    "f_e": {
+     "half_width_68_with": 0.118641,
+     "half_width_68_without": 0.119058
+    },
+    "f_mu": {
+     "half_width_68_with": 0.0707478,
+     "half_width_68_without": 0.0704536
+    },
+    "f_tau": {
+     "half_width_68_with": 0.139464,
+     "half_width_68_without": 0.139717
+    }
+   },
+   "1-10 PeV": {
+    "f_e": {
+     "half_width_68_with": 0.230625,
+     "half_width_68_without": 0.243655
+    },
+    "f_mu": {
+     "half_width_68_with": 0.170488,
+     "half_width_68_without": 0.170752
+    },
+    "f_tau": {
+     "half_width_68_with": 0.268435,
+     "half_width_68_without": 0.273695
+    }
+   }
+  },
+  "icecube_km3net_gvd_pone_gen2": {
+   "1-10 TeV": {
+    "f_e": {
+     "half_width_68_with": 0.5,
+     "half_width_68_without": 0.5
+    },
+    "f_mu": {
+     "half_width_68_with": 0.439732,
+     "half_width_68_without": 0.43955
+    },
+    "f_tau": {
+     "half_width_68_with": 0.5,
+     "half_width_68_without": 0.5
+    }
+   },
+   "10-100 TeV": {
+    "f_e": {
+     "half_width_68_with": 0.273357,
+     "half_width_68_without": 0.273416
+    },
+    "f_mu": {
+     "half_width_68_with": 0.0935719,
+     "half_width_68_without": 0.0933145
+    },
+    "f_tau": {
+     "half_width_68_with": 0.326968,
+     "half_width_68_without": 0.326818
+    }
+   },
+   "0.1-1 PeV": {
+    "f_e": {
+     "half_width_68_with": 0.0927392,
+     "half_width_68_without": 0.0932454
+    },
+    "f_mu": {
+     "half_width_68_with": 0.052325,
+     "half_width_68_without": 0.0521845
+    },
+    "f_tau": {
+     "half_width_68_with": 0.11317,
+     "half_width_68_without": 0.113441
+    }
+   },
+   "1-10 PeV": {
+    "f_e": {
+     "half_width_68_with": 0.171016,
+     "half_width_68_without": 0.18169
+    },
+    "f_mu": {
+     "half_width_68_with": 0.121513,
+     "half_width_68_without": 0.121902
+    },
+    "f_tau": {
+     "half_width_68_with": 0.205587,
+     "half_width_68_without": 0.209277
+    }
+   }
+  },
+  "icecube_km3net_gvd_pone_hunt": {
+   "1-10 TeV": {
+    "f_e": {
+     "half_width_68_with": 0.5,
+     "half_width_68_without": 0.5
+    },
+    "f_mu": {
+     "half_width_68_with": 0.38249,
+     "half_width_68_without": 0.382331
+    },
+    "f_tau": {
+     "half_width_68_with": 0.5,
+     "half_width_68_without": 0.5
+    }
+   },
+   "10-100 TeV": {
+    "f_e": {
+     "half_width_68_with": 0.224488,
+     "half_width_68_without": 0.224636
+    },
+    "f_mu": {
+     "half_width_68_with": 0.0722544,
+     "half_width_68_without": 0.0718148
+    },
+    "f_tau": {
+     "half_width_68_with": 0.277301,
+     "half_width_68_without": 0.277318
+    }
+   },
+   "0.1-1 PeV": {
+    "f_e": {
+     "half_width_68_with": 0.0439518,
+     "half_width_68_without": 0.0442835
+    },
+    "f_mu": {
+     "half_width_68_with": 0.0310731,
+     "half_width_68_without": 0.0310524
+    },
+    "f_tau": {
+     "half_width_68_with": 0.0556032,
+     "half_width_68_without": 0.0557789
+    }
+   },
+   "1-10 PeV": {
+    "f_e": {
+     "half_width_68_with": 0.0964182,
+     "half_width_68_without": 0.103171
+    },
+    "f_mu": {
+     "half_width_68_with": 0.0737605,
+     "half_width_68_without": 0.0755998
+    },
+    "f_tau": {
+     "half_width_68_with": 0.106611,
+     "half_width_68_without": 0.10822
+    }
+   }
+  },
+  "icecube_km3net_gvd_pone_trident": {
+   "1-10 TeV": {
+    "f_e": {
+     "half_width_68_with": 0.5,
+     "half_width_68_without": 0.5
+    },
+    "f_mu": {
+     "half_width_68_with": 0.344021,
+     "half_width_68_without": 0.343798
+    },
+    "f_tau": {
+     "half_width_68_with": 0.5,
+     "half_width_68_without": 0.5
+    }
+   },
+   "10-100 TeV": {
+    "f_e": {
+     "half_width_68_with": 0.209762,
+     "half_width_68_without": 0.209487
+    },
+    "f_mu": {
+     "half_width_68_with": 0.066257,
+     "half_width_68_without": 0.0658201
+    },
+    "f_tau": {
+     "half_width_68_with": 0.270677,
+     "half_width_68_without": 0.269891
+    }
+   },
+   "0.1-1 PeV": {
+    "f_e": {
+     "half_width_68_with": 0.0795062,
+     "half_width_68_without": 0.0803566
+    },
+    "f_mu": {
+     "half_width_68_with": 0.0336756,
+     "half_width_68_without": 0.0335455
+    },
+    "f_tau": {
+     "half_width_68_with": 0.0978867,
+     "half_width_68_without": 0.0983752
+    }
+   },
+   "1-10 PeV": {
+    "f_e": {
+     "half_width_68_with": 0.172452,
+     "half_width_68_without": 0.188391
+    },
+    "f_mu": {
+     "half_width_68_with": 0.0937506,
+     "half_width_68_without": 0.0936474
+    },
+    "f_tau": {
+     "half_width_68_with": 0.207279,
+     "half_width_68_without": 0.215629
+    }
+   }
+  },
+  "icecube_km3net_gvd_pone_neon": {
+   "1-10 TeV": {
+    "f_e": {
+     "half_width_68_with": 0.5,
+     "half_width_68_without": 0.5
+    },
+    "f_mu": {
+     "half_width_68_with": 0.430436,
+     "half_width_68_without": 0.430409
+    },
+    "f_tau": {
+     "half_width_68_with": 0.5,
+     "half_width_68_without": 0.5
+    }
+   },
+   "10-100 TeV": {
+    "f_e": {
+     "half_width_68_with": 0.272982,
+     "half_width_68_without": 0.273128
+    },
+    "f_mu": {
+     "half_width_68_with": 0.092264,
+     "half_width_68_without": 0.0918884
+    },
+    "f_tau": {
+     "half_width_68_with": 0.326616,
+     "half_width_68_without": 0.326523
+    }
+   },
+   "0.1-1 PeV": {
+    "f_e": {
+     "half_width_68_with": 0.0758692,
+     "half_width_68_without": 0.0763072
+    },
+    "f_mu": {
+     "half_width_68_with": 0.0471835,
+     "half_width_68_without": 0.0469754
+    },
+    "f_tau": {
+     "half_width_68_with": 0.0947138,
+     "half_width_68_without": 0.0949287
+    }
+   },
+   "1-10 PeV": {
+    "f_e": {
+     "half_width_68_with": 0.162486,
+     "half_width_68_without": 0.170906
+    },
+    "f_mu": {
+     "half_width_68_with": 0.118548,
+     "half_width_68_without": 0.118713
+    },
+    "f_tau": {
+     "half_width_68_with": 0.18798,
+     "half_width_68_without": 0.191346
+    }
+   }
+  },
+  "all_eight": {
+   "1-10 TeV": {
+    "f_e": {
+     "half_width_68_with": 0.5,
+     "half_width_68_without": 0.5
+    },
+    "f_mu": {
+     "half_width_68_with": 0.314052,
+     "half_width_68_without": 0.313976
+    },
+    "f_tau": {
+     "half_width_68_with": 0.481157,
+     "half_width_68_without": 0.481536
+    }
+   },
+   "10-100 TeV": {
+    "f_e": {
+     "half_width_68_with": 0.154239,
+     "half_width_68_without": 0.154353
+    },
+    "f_mu": {
+     "half_width_68_with": 0.0466199,
+     "half_width_68_without": 0.0459531
+    },
+    "f_tau": {
+     "half_width_68_with": 0.196836,
+     "half_width_68_without": 0.196632
+    }
+   },
+   "0.1-1 PeV": {
+    "f_e": {
+     "half_width_68_with": 0.0367885,
+     "half_width_68_without": 0.0371419
+    },
+    "f_mu": {
+     "half_width_68_with": 0.0203139,
+     "half_width_68_without": 0.0202642
+    },
+    "f_tau": {
+     "half_width_68_with": 0.0466141,
+     "half_width_68_without": 0.0468133
+    }
+   },
+   "1-10 PeV": {
+    "f_e": {
+     "half_width_68_with": 0.0788607,
+     "half_width_68_without": 0.084208
+    },
+    "f_mu": {
+     "half_width_68_with": 0.0504858,
+     "half_width_68_without": 0.0511905
+    },
+    "f_tau": {
+     "half_width_68_with": 0.0906683,
+     "half_width_68_without": 0.0925136
+    }
+   }
+  }
+ }
+}

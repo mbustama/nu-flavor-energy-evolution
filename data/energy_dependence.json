@@ -1,0 +1,469 @@
+{
+ "description": "How strongly an energy-independent composition is excluded (the paper's Table B.1 and Fig. B.2)",
+ "notes": [
+  "delta_chi2: one composition at all energies (1 TeV-10 PeV) against one per decade, both fitted; six more parameters. sigma: the one-sided significance of the median Delta chi^2 for six degrees of freedom.",
+  "steps: a sharp step between two source classes at E_step: the significance against log10(E_step / GeV).",
+  "Classes: n = neutron decay, pi = pion decay, mub = muon decay, mud = muon-damped, charm.",
+  "Exposure: IceCube 25 years; KM3NeT (ARCA), Baikal-GVD, P-ONE, IceCube-Gen2, TRIDENT, NEON and HUNT 10 years each."
+ ],
+ "table": [
+  {
+   "assumed_flux": "Neutron decay -> pion decay at 100 TeV",
+   "icecube_km3net_gvd": {
+    "delta_chi2": 4.87667,
+    "sigma": 1.15172
+   },
+   "icecube_km3net_gvd_pone_gen2": {
+    "delta_chi2": 9.02103,
+    "sigma": 1.90224
+   },
+   "all_eight": {
+    "delta_chi2": 49.6818,
+    "sigma": 6.09907
+   }
+  },
+  {
+   "assumed_flux": "Pion decay -> muon-damped at 100 TeV",
+   "icecube_km3net_gvd": {
+    "delta_chi2": 1.42338,
+    "sigma": 0.375283
+   },
+   "icecube_km3net_gvd_pone_gen2": {
+    "delta_chi2": 2.62429,
+    "sigma": 0.665378
+   },
+   "all_eight": {
+    "delta_chi2": 16.0289,
+    "sigma": 2.91503
+   }
+  },
+  {
+   "assumed_flux": "Muon decay -> muon-damped at 100 TeV",
+   "icecube_km3net_gvd": {
+    "delta_chi2": 3.11514,
+    "sigma": 0.777373
+   },
+   "icecube_km3net_gvd_pone_gen2": {
+    "delta_chi2": 5.73047,
+    "sigma": 1.3196
+   },
+   "all_eight": {
+    "delta_chi2": 34.5108,
+    "sigma": 4.86842
+   }
+  },
+  {
+   "assumed_flux": "Neutron decay -> muon-damped at 100 TeV",
+   "icecube_km3net_gvd": {
+    "delta_chi2": 11.7234,
+    "sigma": 2.32229
+   },
+   "icecube_km3net_gvd_pone_gen2": {
+    "delta_chi2": 21.366,
+    "sigma": 3.55728
+   },
+   "all_eight": {
+    "delta_chi2": 122.317,
+    "sigma": 10.2722
+   }
+  },
+  {
+   "assumed_flux": "Muon-damped -> charm at 100 TeV",
+   "icecube_km3net_gvd": {
+    "delta_chi2": 3.12966,
+    "sigma": 0.78063
+   },
+   "icecube_km3net_gvd_pone_gen2": {
+    "delta_chi2": 5.77826,
+    "sigma": 1.32876
+   },
+   "all_eight": {
+    "delta_chi2": 33.4573,
+    "sigma": 4.77365
+   }
+  },
+  {
+   "assumed_flux": "Pion decay -> charm at 100 TeV",
+   "icecube_km3net_gvd": {
+    "delta_chi2": 0.333519,
+    "sigma": 0.0909867
+   },
+   "icecube_km3net_gvd_pone_gen2": {
+    "delta_chi2": 0.619077,
+    "sigma": 0.167432
+   },
+   "all_eight": {
+    "delta_chi2": 3.46428,
+    "sigma": 0.854874
+   }
+  },
+  {
+   "assumed_flux": "Neutron decay -> pion decay -> muon-damped, smooth",
+   "icecube_km3net_gvd": {
+    "delta_chi2": 5.45346,
+    "sigma": 1.26601
+   },
+   "icecube_km3net_gvd_pone_gen2": {
+    "delta_chi2": 10.1422,
+    "sigma": 2.0819
+   },
+   "all_eight": {
+    "delta_chi2": 50.9492,
+    "sigma": 6.19261
+   }
+  },
+  {
+   "assumed_flux": "Neutron decay -> pion decay -> muon-damped, sharp",
+   "icecube_km3net_gvd": {
+    "delta_chi2": 6.50692,
+    "sigma": 1.46566
+   },
+   "icecube_km3net_gvd_pone_gen2": {
+    "delta_chi2": 12.062,
+    "sigma": 2.37198
+   },
+   "all_eight": {
+    "delta_chi2": 62.9176,
+    "sigma": 7.02302
+   }
+  },
+  {
+   "assumed_flux": "Cooling, B = 1e5 G",
+   "icecube_km3net_gvd": {
+    "delta_chi2": 0.596915,
+    "sigma": 0.161548
+   },
+   "icecube_km3net_gvd_pone_gen2": {
+    "delta_chi2": 1.08113,
+    "sigma": 0.288192
+   },
+   "all_eight": {
+    "delta_chi2": 3.66628,
+    "sigma": 0.898929
+   }
+  },
+  {
+   "assumed_flux": "Bump from neutron decay",
+   "icecube_km3net_gvd": {
+    "delta_chi2": 2.80086,
+    "sigma": 0.706083
+   },
+   "icecube_km3net_gvd_pone_gen2": {
+    "delta_chi2": 5.14272,
+    "sigma": 1.2049
+   },
+   "all_eight": {
+    "delta_chi2": 26.1552,
+    "sigma": 4.07136
+   }
+  },
+  {
+   "assumed_flux": "Decay, tau/m = 316 s/eV",
+   "icecube_km3net_gvd": {
+    "delta_chi2": 5.82145,
+    "sigma": 1.33703
+   },
+   "icecube_km3net_gvd_pone_gen2": {
+    "delta_chi2": 10.8891,
+    "sigma": 2.19722
+   },
+   "all_eight": {
+    "delta_chi2": 50.6387,
+    "sigma": 6.1698
+   }
+  },
+  {
+   "assumed_flux": "Decay, tau/m = 1e3 s/eV",
+   "icecube_km3net_gvd": {
+    "delta_chi2": 6.53636,
+    "sigma": 1.47108
+   },
+   "icecube_km3net_gvd_pone_gen2": {
+    "delta_chi2": 12.1242,
+    "sigma": 2.38105
+   },
+   "all_eight": {
+    "delta_chi2": 54.7725,
+    "sigma": 6.4678
+   }
+  },
+  {
+   "assumed_flux": "Lorentz violation, d = 4",
+   "icecube_km3net_gvd": {
+    "delta_chi2": 13.7069,
+    "sigma": 2.60541
+   },
+   "icecube_km3net_gvd_pone_gen2": {
+    "delta_chi2": 24.9388,
+    "sigma": 3.94542
+   },
+   "all_eight": {
+    "delta_chi2": 144.207,
+    "sigma": 11.2518
+   }
+  },
+  {
+   "assumed_flux": "Lorentz violation, d = 6",
+   "icecube_km3net_gvd": {
+    "delta_chi2": 14.2606,
+    "sigma": 2.68121
+   },
+   "icecube_km3net_gvd_pone_gen2": {
+    "delta_chi2": 26.1021,
+    "sigma": 4.06592
+   },
+   "all_eight": {
+    "delta_chi2": 151.783,
+    "sigma": 11.5727
+   }
+  }
+ ],
+ "steps": {
+  "n_to_pi": {
+   "title": "n decay to pi decay",
+   "log10_E_step_GeV": [
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0
+   ],
+   "sigma": {
+    "icecube_km3net_gvd": [
+     0.0189248,
+     0.397588,
+     1.15172,
+     0.743874,
+     0.319569,
+     0.0247466,
+     3.86739e-05
+    ],
+    "icecube_km3net_gvd_pone_gen2": [
+     0.0333494,
+     0.698943,
+     1.90224,
+     1.29771,
+     0.600304,
+     0.0580133,
+     0.00011555
+    ],
+    "all_eight": [
+     0.128089,
+     1.85029,
+     6.09907,
+     4.24562,
+     2.33441,
+     0.246455,
+     0.000408967
+    ]
+   }
+  },
+  "pi_to_mud": {
+   "title": "pi decay to mu-damped",
+   "log10_E_step_GeV": [
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0
+   ],
+   "sigma": {
+    "icecube_km3net_gvd": [
+     0.00608356,
+     0.126842,
+     0.375283,
+     0.218542,
+     0.096746,
+     0.00844204,
+     0.000269836
+    ],
+    "icecube_km3net_gvd_pone_gen2": [
+     0.0107685,
+     0.228764,
+     0.665378,
+     0.414747,
+     0.197726,
+     0.0232099,
+     0.00113266
+    ],
+    "all_eight": [
+     0.0421653,
+     0.826759,
+     2.91503,
+     1.76281,
+     0.831796,
+     0.0718312,
+     0.00137397
+    ]
+   }
+  },
+  "mub_to_mud": {
+   "title": "mu decay to mu-damped",
+   "log10_E_step_GeV": [
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0
+   ],
+   "sigma": {
+    "icecube_km3net_gvd": [
+     0.013239,
+     0.276296,
+     0.777373,
+     0.470837,
+     0.210529,
+     0.0191182,
+     0.000337867
+    ],
+    "icecube_km3net_gvd_pone_gen2": [
+     0.0231469,
+     0.48894,
+     1.3196,
+     0.855477,
+     0.411194,
+     0.0456837,
+     0.00146082
+    ],
+    "all_eight": [
+     0.0940039,
+     1.61959,
+     4.86842,
+     3.14227,
+     1.61636,
+     0.158146,
+     0.00203092
+    ]
+   }
+  },
+  "n_to_mud": {
+   "title": "n decay to mu-damped",
+   "log10_E_step_GeV": [
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0
+   ],
+   "sigma": {
+    "icecube_km3net_gvd": [
+     0.0522317,
+     0.957058,
+     2.32229,
+     1.54998,
+     0.73105,
+     0.0690554,
+     0.000757622
+    ],
+    "icecube_km3net_gvd_pone_gen2": [
+     0.0916941,
+     1.58316,
+     3.55728,
+     2.53018,
+     1.28577,
+     0.143427,
+     0.00260199
+    ],
+    "all_eight": [
+     0.379732,
+     4.21318,
+     10.2722,
+     7.22628,
+     4.20336,
+     0.563961,
+     0.00468654
+    ]
+   }
+  },
+  "mud_to_charm": {
+   "title": "mu-damped to charm",
+   "log10_E_step_GeV": [
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0
+   ],
+   "sigma": {
+    "icecube_km3net_gvd": [
+     0.00956388,
+     0.232914,
+     0.78063,
+     0.483767,
+     0.231446,
+     0.0276566,
+     0.000165473
+    ],
+    "icecube_km3net_gvd_pone_gen2": [
+     0.0186251,
+     0.439678,
+     1.32876,
+     0.874968,
+     0.433964,
+     0.0553232,
+     0.000408612
+    ],
+    "all_eight": [
+     0.0638313,
+     1.02135,
+     4.77365,
+     3.27751,
+     1.6673,
+     0.157685,
+     0.000908915
+    ]
+   }
+  },
+  "pi_to_charm": {
+   "title": "pi decay to charm",
+   "log10_E_step_GeV": [
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0
+   ],
+   "sigma": {
+    "icecube_km3net_gvd": [
+     0.00106448,
+     0.0261822,
+     0.0909867,
+     0.0567355,
+     0.0256265,
+     0.0028408,
+     0.000157285
+    ],
+    "icecube_km3net_gvd_pone_gen2": [
+     0.00218702,
+     0.0504263,
+     0.167432,
+     0.108458,
+     0.0511959,
+     0.00676597,
+     0.000315652
+    ],
+    "all_eight": [
+     0.00770623,
+     0.128828,
+     0.854874,
+     0.525635,
+     0.231271,
+     0.0216174,
+     0.000761354
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,260 @@
+{
+ "description": "The 95% C.L. limits on neutrino decay and Lorentz violation, and how strongly a neutron-decay bump is seen (the paper's Tables D.1, D.2 and D.3)",
+ "notes": [
+  "decay: lower limits on tau/m of nu_2 and nu_3 [s/eV]; lorentz_violation_*: upper limits on kappa_4 (dimensionless) and kappa_6 [GeV^-2].",
+  "sources_free: the composition at the sources free along (f_e,S, 1 - f_e,S, 0); sources_pion_decay: the sources known to make neutrinos by pion decay.",
+  "Mixing nu_e with nu_tau with the sources free: Delta chi^2 is not monotonic in E_LIV (sources with f_e,S near 2/3 mimic a dominant term), so the excluded ranges of log10(E_LIV / GeV) are given instead of a limit; None at an end: open at the scanned range's edge.",
+  "neutron_decay_bump: Delta chi^2 with which no bump is excluded, the sources free.",
+  "Exposure: IceCube 25 years; KM3NeT (ARCA), Baikal-GVD, P-ONE, IceCube-Gen2, TRIDENT, NEON and HUNT 10 years each."
+ ],
+ "limits": {
+  "icecube_km3net_gvd": {
+   "decay": {
+    "one_composition_all_energies": {
+     "sources_free": 640.619,
+     "sources_pion_decay": 2527.54
+    },
+    "one_composition_per_decade": {
+     "sources_free": 2346.42,
+     "sources_pion_decay": 3572.86
+    }
+   },
+   "lorentz_violation_d4": {
+    "one_composition_all_energies": {
+     "sources_free": 8.67085e-33,
+     "sources_pion_decay": 5.8827e-33
+    },
+    "one_composition_per_decade": {
+     "sources_free": 1.99216e-33,
+     "sources_pion_decay": 7.65091e-34
+    }
+   },
+   "lorentz_violation_d6": {
+    "one_composition_all_energies": {
+     "sources_free": 8.90259e-44,
+     "sources_pion_decay": 5.47466e-44
+    },
+    "one_composition_per_decade": {
+     "sources_free": 4.64065e-45,
+     "sources_pion_decay": 7.83811e-46
+    }
+   },
+   "lorentz_violation_d4_emu": {
+    "one_composition_all_energies": {
+     "sources_free": 1.70058e-32
+    },
+    "one_composition_per_decade": {
+     "sources_free": 7.22395e-33
+    }
+   },
+   "lorentz_violation_d6_emu": {
+    "one_composition_all_energies": {
+     "sources_free": 1.49807e-43
+    },
+    "one_composition_per_decade": {
+     "sources_free": 4.26331e-44
+    }
+   },
+   "lorentz_violation_d4_etau": {
+    "one_composition_all_energies": {
+     "sources_pion_decay": 3.46467e-32,
+     "sources_free_excluded_log10_E_LIV_GeV": []
+    },
+    "one_composition_per_decade": {
+     "sources_pion_decay": 1.79686e-33,
+     "sources_free_excluded_log10_E_LIV_GeV": []
+    }
+   },
+   "lorentz_violation_d6_etau": {
+    "one_composition_all_energies": {
+     "sources_pion_decay": 6.72077e-43,
+     "sources_free_excluded_log10_E_LIV_GeV": []
+    },
+    "one_composition_per_decade": {
+     "sources_pion_decay": 1.93059e-45,
+     "sources_free_excluded_log10_E_LIV_GeV": []
+    }
+   },
+   "neutron_decay_bump": {
+    "one_composition_all_energies": {
+     "delta_chi2_of_no_bump": 0.12361
+    },
+    "one_composition_per_decade": {
+     "delta_chi2_of_no_bump": 2.77385
+    }
+   }
+  },
+  "icecube_km3net_gvd_pone_gen2": {
+   "decay": {
+    "one_composition_all_energies": {
+     "sources_free": 910.157,
+     "sources_pion_decay": 3954.44
+    },
+    "one_composition_per_decade": {
+     "sources_free": 3981.8,
+     "sources_pion_decay": 5728.19
+    }
+   },
+   "lorentz_violation_d4": {
+    "one_composition_all_energies": {
+     "sources_free": 4.87689e-33,
+     "sources_pion_decay": 3.1288e-33
+    },
+    "one_composition_per_decade": {
+     "sources_free": 4.00421e-34,
+     "sources_pion_decay": 2.77301e-34
+    }
+   },
+   "lorentz_violation_d6": {
+    "one_composition_all_energies": {
+     "sources_free": 3.45447e-44,
+     "sources_pion_decay": 1.65037e-44
+    },
+    "one_composition_per_decade": {
+     "sources_free": 2.54866e-46,
+     "sources_pion_decay": 1.07801e-46
+    }
+   },
+   "lorentz_violation_d4_emu": {
+    "one_composition_all_energies": {
+     "sources_free": 8.7465e-33
+    },
+    "one_composition_per_decade": {
+     "sources_free": 1.97907e-33
+    }
+   },
+   "lorentz_violation_d6_emu": {
+    "one_composition_all_energies": {
+     "sources_free": 4.70273e-44
+    },
+    "one_composition_per_decade": {
+     "sources_free": 2.41006e-45
+    }
+   },
+   "lorentz_violation_d4_etau": {
+    "one_composition_all_energies": {
+     "sources_pion_decay": 1.36904e-32,
+     "sources_free_excluded_log10_E_LIV_GeV": []
+    },
+    "one_composition_per_decade": {
+     "sources_pion_decay": 6.29152e-34,
+     "sources_free_excluded_log10_E_LIV_GeV": [
+      [
+       5.18909,
+       6.08793
+      ]
+     ]
+    }
+   },
+   "lorentz_violation_d6_etau": {
+    "one_composition_all_energies": {
+     "sources_pion_decay": 1.0412e-43,
+     "sources_free_excluded_log10_E_LIV_GeV": []
+    },
+    "one_composition_per_decade": {
+     "sources_pion_decay": 2.76677e-46,
+     "sources_free_excluded_log10_E_LIV_GeV": [
+      [
+       4.99625,
+       6.04183
+      ]
+     ]
+    }
+   },
+   "neutron_decay_bump": {
+    "one_composition_all_energies": {
+     "delta_chi2_of_no_bump": 0.253103
+    },
+    "one_composition_per_decade": {
+     "delta_chi2_of_no_bump": 5.14261
+    }
+   }
+  },
+  "all_eight": {
+   "decay": {
+    "one_composition_all_energies": {
+     "sources_free": 2158.58,
+     "sources_pion_decay": 7128.74
+    },
+    "one_composition_per_decade": {
+     "sources_free": 8618.75,
+     "sources_pion_decay": 10584.3
+    }
+   },
+   "lorentz_violation_d4": {
+    "one_composition_all_energies": {
+     "sources_free": 7.99217e-34,
+     "sources_pion_decay": 4.8582e-34
+    },
+    "one_composition_per_decade": {
+     "sources_free": 6.37161e-35,
+     "sources_pion_decay": 5.93773e-35
+    }
+   },
+   "lorentz_violation_d6": {
+    "one_composition_all_energies": {
+     "sources_free": 8.17852e-46,
+     "sources_pion_decay": 4.54045e-46
+    },
+    "one_composition_per_decade": {
+     "sources_free": 7.82278e-48,
+     "sources_pion_decay": 7.5156e-48
+    }
+   },
+   "lorentz_violation_d4_emu": {
+    "one_composition_all_energies": {
+     "sources_free": 1.38225e-33
+    },
+    "one_composition_per_decade": {
+     "sources_free": 2.7968e-34
+    }
+   },
+   "lorentz_violation_d6_emu": {
+    "one_composition_all_energies": {
+     "sources_free": 1.43635e-45
+    },
+    "one_composition_per_decade": {
+     "sources_free": 6.69824e-47
+    }
+   },
+   "lorentz_violation_d4_etau": {
+    "one_composition_all_energies": {
+     "sources_pion_decay": 1.8835e-33,
+     "sources_free_excluded_log10_E_LIV_GeV": []
+    },
+    "one_composition_per_decade": {
+     "sources_pion_decay": 1.67112e-34,
+     "sources_free_excluded_log10_E_LIV_GeV": [
+      [
+       4.88576,
+       6.43712
+      ]
+     ]
+    }
+   },
+   "lorentz_violation_d6_etau": {
+    "one_composition_all_energies": {
+     "sources_pion_decay": 2.11732e-45,
+     "sources_free_excluded_log10_E_LIV_GeV": []
+    },
+    "one_composition_per_decade": {
+     "sources_pion_decay": 1.9314e-47,
+     "sources_free_excluded_log10_E_LIV_GeV": [
+      [
+       4.6985,
+       6.44687
+      ]
+     ]
+    }
+   },
+   "neutron_decay_bump": {
+    "one_composition_all_energies": {
+     "delta_chi2_of_no_bump": 0.729899
+    },
+    "one_composition_per_decade": {
+     "delta_chi2_of_no_bump": 25.9685
+    }
+   }
+  }
+ }
+}

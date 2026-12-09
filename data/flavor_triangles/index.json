@@ -1,0 +1,872 @@
+{
+ "description": "One row per file in this folder: what it holds",
+ "notes": [
+  "Files: <assumed flux>__<telescopes>__<decade>.json"
+ ],
+ "files": [
+  {
+   "file": "pion_decay__icecube_km3net_gvd__1-10TeV.json",
+   "assumed_flux": "pion_decay",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "pion_decay__icecube_km3net_gvd__10-100TeV.json",
+   "assumed_flux": "pion_decay",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "pion_decay__icecube_km3net_gvd__0.1-1PeV.json",
+   "assumed_flux": "pion_decay",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "pion_decay__icecube_km3net_gvd__1-10PeV.json",
+   "assumed_flux": "pion_decay",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "pion_decay__icecube_km3net_gvd_pone_gen2__1-10TeV.json",
+   "assumed_flux": "pion_decay",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "pion_decay__icecube_km3net_gvd_pone_gen2__10-100TeV.json",
+   "assumed_flux": "pion_decay",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "pion_decay__icecube_km3net_gvd_pone_gen2__0.1-1PeV.json",
+   "assumed_flux": "pion_decay",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "pion_decay__icecube_km3net_gvd_pone_gen2__1-10PeV.json",
+   "assumed_flux": "pion_decay",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "pion_decay__all_eight__1-10TeV.json",
+   "assumed_flux": "pion_decay",
+   "telescopes": "all_eight",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "pion_decay__all_eight__10-100TeV.json",
+   "assumed_flux": "pion_decay",
+   "telescopes": "all_eight",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "pion_decay__all_eight__0.1-1PeV.json",
+   "assumed_flux": "pion_decay",
+   "telescopes": "all_eight",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "pion_decay__all_eight__1-10PeV.json",
+   "assumed_flux": "pion_decay",
+   "telescopes": "all_eight",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "cooling_B1e5G__icecube_km3net_gvd__1-10TeV.json",
+   "assumed_flux": "cooling_B1e5G",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "cooling_B1e5G__icecube_km3net_gvd__10-100TeV.json",
+   "assumed_flux": "cooling_B1e5G",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "cooling_B1e5G__icecube_km3net_gvd__0.1-1PeV.json",
+   "assumed_flux": "cooling_B1e5G",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "cooling_B1e5G__icecube_km3net_gvd__1-10PeV.json",
+   "assumed_flux": "cooling_B1e5G",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "cooling_B1e5G__icecube_km3net_gvd_pone_gen2__1-10TeV.json",
+   "assumed_flux": "cooling_B1e5G",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "cooling_B1e5G__icecube_km3net_gvd_pone_gen2__10-100TeV.json",
+   "assumed_flux": "cooling_B1e5G",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "cooling_B1e5G__icecube_km3net_gvd_pone_gen2__0.1-1PeV.json",
+   "assumed_flux": "cooling_B1e5G",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "cooling_B1e5G__icecube_km3net_gvd_pone_gen2__1-10PeV.json",
+   "assumed_flux": "cooling_B1e5G",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "cooling_B1e5G__all_eight__1-10TeV.json",
+   "assumed_flux": "cooling_B1e5G",
+   "telescopes": "all_eight",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "cooling_B1e5G__all_eight__10-100TeV.json",
+   "assumed_flux": "cooling_B1e5G",
+   "telescopes": "all_eight",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "cooling_B1e5G__all_eight__0.1-1PeV.json",
+   "assumed_flux": "cooling_B1e5G",
+   "telescopes": "all_eight",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "cooling_B1e5G__all_eight__1-10PeV.json",
+   "assumed_flux": "cooling_B1e5G",
+   "telescopes": "all_eight",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "neutron_decay_bump__icecube_km3net_gvd__1-10TeV.json",
+   "assumed_flux": "neutron_decay_bump",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "neutron_decay_bump__icecube_km3net_gvd__10-100TeV.json",
+   "assumed_flux": "neutron_decay_bump",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "neutron_decay_bump__icecube_km3net_gvd__0.1-1PeV.json",
+   "assumed_flux": "neutron_decay_bump",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "neutron_decay_bump__icecube_km3net_gvd__1-10PeV.json",
+   "assumed_flux": "neutron_decay_bump",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "neutron_decay_bump__icecube_km3net_gvd_pone_gen2__1-10TeV.json",
+   "assumed_flux": "neutron_decay_bump",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "neutron_decay_bump__icecube_km3net_gvd_pone_gen2__10-100TeV.json",
+   "assumed_flux": "neutron_decay_bump",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "neutron_decay_bump__icecube_km3net_gvd_pone_gen2__0.1-1PeV.json",
+   "assumed_flux": "neutron_decay_bump",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "neutron_decay_bump__icecube_km3net_gvd_pone_gen2__1-10PeV.json",
+   "assumed_flux": "neutron_decay_bump",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "neutron_decay_bump__all_eight__1-10TeV.json",
+   "assumed_flux": "neutron_decay_bump",
+   "telescopes": "all_eight",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "neutron_decay_bump__all_eight__10-100TeV.json",
+   "assumed_flux": "neutron_decay_bump",
+   "telescopes": "all_eight",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "neutron_decay_bump__all_eight__0.1-1PeV.json",
+   "assumed_flux": "neutron_decay_bump",
+   "telescopes": "all_eight",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "neutron_decay_bump__all_eight__1-10PeV.json",
+   "assumed_flux": "neutron_decay_bump",
+   "telescopes": "all_eight",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "nue_bump__icecube_km3net_gvd__1-10TeV.json",
+   "assumed_flux": "nue_bump",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "nue_bump__icecube_km3net_gvd__10-100TeV.json",
+   "assumed_flux": "nue_bump",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "nue_bump__icecube_km3net_gvd__0.1-1PeV.json",
+   "assumed_flux": "nue_bump",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "nue_bump__icecube_km3net_gvd__1-10PeV.json",
+   "assumed_flux": "nue_bump",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "nue_bump__icecube_km3net_gvd_pone_gen2__1-10TeV.json",
+   "assumed_flux": "nue_bump",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "nue_bump__icecube_km3net_gvd_pone_gen2__10-100TeV.json",
+   "assumed_flux": "nue_bump",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "nue_bump__icecube_km3net_gvd_pone_gen2__0.1-1PeV.json",
+   "assumed_flux": "nue_bump",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "nue_bump__icecube_km3net_gvd_pone_gen2__1-10PeV.json",
+   "assumed_flux": "nue_bump",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "nue_bump__all_eight__1-10TeV.json",
+   "assumed_flux": "nue_bump",
+   "telescopes": "all_eight",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "nue_bump__all_eight__10-100TeV.json",
+   "assumed_flux": "nue_bump",
+   "telescopes": "all_eight",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "nue_bump__all_eight__0.1-1PeV.json",
+   "assumed_flux": "nue_bump",
+   "telescopes": "all_eight",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "nue_bump__all_eight__1-10PeV.json",
+   "assumed_flux": "nue_bump",
+   "telescopes": "all_eight",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "decay_tau_m_1e3__icecube_km3net_gvd__1-10TeV.json",
+   "assumed_flux": "decay_tau_m_1e3",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "decay_tau_m_1e3__icecube_km3net_gvd__10-100TeV.json",
+   "assumed_flux": "decay_tau_m_1e3",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "decay_tau_m_1e3__icecube_km3net_gvd__0.1-1PeV.json",
+   "assumed_flux": "decay_tau_m_1e3",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "decay_tau_m_1e3__icecube_km3net_gvd__1-10PeV.json",
+   "assumed_flux": "decay_tau_m_1e3",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "decay_tau_m_1e3__icecube_km3net_gvd_pone_gen2__1-10TeV.json",
+   "assumed_flux": "decay_tau_m_1e3",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "decay_tau_m_1e3__icecube_km3net_gvd_pone_gen2__10-100TeV.json",
+   "assumed_flux": "decay_tau_m_1e3",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "decay_tau_m_1e3__icecube_km3net_gvd_pone_gen2__0.1-1PeV.json",
+   "assumed_flux": "decay_tau_m_1e3",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "decay_tau_m_1e3__icecube_km3net_gvd_pone_gen2__1-10PeV.json",
+   "assumed_flux": "decay_tau_m_1e3",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "decay_tau_m_1e3__all_eight__1-10TeV.json",
+   "assumed_flux": "decay_tau_m_1e3",
+   "telescopes": "all_eight",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "decay_tau_m_1e3__all_eight__10-100TeV.json",
+   "assumed_flux": "decay_tau_m_1e3",
+   "telescopes": "all_eight",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "decay_tau_m_1e3__all_eight__0.1-1PeV.json",
+   "assumed_flux": "decay_tau_m_1e3",
+   "telescopes": "all_eight",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "decay_tau_m_1e3__all_eight__1-10PeV.json",
+   "assumed_flux": "decay_tau_m_1e3",
+   "telescopes": "all_eight",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "decay_tau_m_316__icecube_km3net_gvd__1-10TeV.json",
+   "assumed_flux": "decay_tau_m_316",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "decay_tau_m_316__icecube_km3net_gvd__10-100TeV.json",
+   "assumed_flux": "decay_tau_m_316",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "decay_tau_m_316__icecube_km3net_gvd__0.1-1PeV.json",
+   "assumed_flux": "decay_tau_m_316",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "decay_tau_m_316__icecube_km3net_gvd__1-10PeV.json",
+   "assumed_flux": "decay_tau_m_316",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "decay_tau_m_316__icecube_km3net_gvd_pone_gen2__1-10TeV.json",
+   "assumed_flux": "decay_tau_m_316",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "decay_tau_m_316__icecube_km3net_gvd_pone_gen2__10-100TeV.json",
+   "assumed_flux": "decay_tau_m_316",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "decay_tau_m_316__icecube_km3net_gvd_pone_gen2__0.1-1PeV.json",
+   "assumed_flux": "decay_tau_m_316",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "decay_tau_m_316__icecube_km3net_gvd_pone_gen2__1-10PeV.json",
+   "assumed_flux": "decay_tau_m_316",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "decay_tau_m_316__all_eight__1-10TeV.json",
+   "assumed_flux": "decay_tau_m_316",
+   "telescopes": "all_eight",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "decay_tau_m_316__all_eight__10-100TeV.json",
+   "assumed_flux": "decay_tau_m_316",
+   "telescopes": "all_eight",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "decay_tau_m_316__all_eight__0.1-1PeV.json",
+   "assumed_flux": "decay_tau_m_316",
+   "telescopes": "all_eight",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "decay_tau_m_316__all_eight__1-10PeV.json",
+   "assumed_flux": "decay_tau_m_316",
+   "telescopes": "all_eight",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "lorentz_violation_d4__icecube_km3net_gvd__1-10TeV.json",
+   "assumed_flux": "lorentz_violation_d4",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "lorentz_violation_d4__icecube_km3net_gvd__10-100TeV.json",
+   "assumed_flux": "lorentz_violation_d4",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "lorentz_violation_d4__icecube_km3net_gvd__0.1-1PeV.json",
+   "assumed_flux": "lorentz_violation_d4",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "lorentz_violation_d4__icecube_km3net_gvd__1-10PeV.json",
+   "assumed_flux": "lorentz_violation_d4",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "lorentz_violation_d4__icecube_km3net_gvd_pone_gen2__1-10TeV.json",
+   "assumed_flux": "lorentz_violation_d4",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "lorentz_violation_d4__icecube_km3net_gvd_pone_gen2__10-100TeV.json",
+   "assumed_flux": "lorentz_violation_d4",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "lorentz_violation_d4__icecube_km3net_gvd_pone_gen2__0.1-1PeV.json",
+   "assumed_flux": "lorentz_violation_d4",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "lorentz_violation_d4__icecube_km3net_gvd_pone_gen2__1-10PeV.json",
+   "assumed_flux": "lorentz_violation_d4",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "lorentz_violation_d4__all_eight__1-10TeV.json",
+   "assumed_flux": "lorentz_violation_d4",
+   "telescopes": "all_eight",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "lorentz_violation_d4__all_eight__10-100TeV.json",
+   "assumed_flux": "lorentz_violation_d4",
+   "telescopes": "all_eight",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "lorentz_violation_d4__all_eight__0.1-1PeV.json",
+   "assumed_flux": "lorentz_violation_d4",
+   "telescopes": "all_eight",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "lorentz_violation_d4__all_eight__1-10PeV.json",
+   "assumed_flux": "lorentz_violation_d4",
+   "telescopes": "all_eight",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "lorentz_violation_d6__icecube_km3net_gvd__1-10TeV.json",
+   "assumed_flux": "lorentz_violation_d6",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "lorentz_violation_d6__icecube_km3net_gvd__10-100TeV.json",
+   "assumed_flux": "lorentz_violation_d6",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "lorentz_violation_d6__icecube_km3net_gvd__0.1-1PeV.json",
+   "assumed_flux": "lorentz_violation_d6",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "lorentz_violation_d6__icecube_km3net_gvd__1-10PeV.json",
+   "assumed_flux": "lorentz_violation_d6",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "lorentz_violation_d6__icecube_km3net_gvd_pone_gen2__1-10TeV.json",
+   "assumed_flux": "lorentz_violation_d6",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "lorentz_violation_d6__icecube_km3net_gvd_pone_gen2__10-100TeV.json",
+   "assumed_flux": "lorentz_violation_d6",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "lorentz_violation_d6__icecube_km3net_gvd_pone_gen2__0.1-1PeV.json",
+   "assumed_flux": "lorentz_violation_d6",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "lorentz_violation_d6__icecube_km3net_gvd_pone_gen2__1-10PeV.json",
+   "assumed_flux": "lorentz_violation_d6",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "lorentz_violation_d6__all_eight__1-10TeV.json",
+   "assumed_flux": "lorentz_violation_d6",
+   "telescopes": "all_eight",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "lorentz_violation_d6__all_eight__10-100TeV.json",
+   "assumed_flux": "lorentz_violation_d6",
+   "telescopes": "all_eight",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "lorentz_violation_d6__all_eight__0.1-1PeV.json",
+   "assumed_flux": "lorentz_violation_d6",
+   "telescopes": "all_eight",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "lorentz_violation_d6__all_eight__1-10PeV.json",
+   "assumed_flux": "lorentz_violation_d6",
+   "telescopes": "all_eight",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "sequence_n_pi_mud__icecube_km3net_gvd__1-10TeV.json",
+   "assumed_flux": "sequence_n_pi_mud",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "sequence_n_pi_mud__icecube_km3net_gvd__10-100TeV.json",
+   "assumed_flux": "sequence_n_pi_mud",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "sequence_n_pi_mud__icecube_km3net_gvd__0.1-1PeV.json",
+   "assumed_flux": "sequence_n_pi_mud",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "sequence_n_pi_mud__icecube_km3net_gvd__1-10PeV.json",
+   "assumed_flux": "sequence_n_pi_mud",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "sequence_n_pi_mud__icecube_km3net_gvd_pone_gen2__1-10TeV.json",
+   "assumed_flux": "sequence_n_pi_mud",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "sequence_n_pi_mud__icecube_km3net_gvd_pone_gen2__10-100TeV.json",
+   "assumed_flux": "sequence_n_pi_mud",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "sequence_n_pi_mud__icecube_km3net_gvd_pone_gen2__0.1-1PeV.json",
+   "assumed_flux": "sequence_n_pi_mud",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "sequence_n_pi_mud__icecube_km3net_gvd_pone_gen2__1-10PeV.json",
+   "assumed_flux": "sequence_n_pi_mud",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "sequence_n_pi_mud__all_eight__1-10TeV.json",
+   "assumed_flux": "sequence_n_pi_mud",
+   "telescopes": "all_eight",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "sequence_n_pi_mud__all_eight__10-100TeV.json",
+   "assumed_flux": "sequence_n_pi_mud",
+   "telescopes": "all_eight",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "sequence_n_pi_mud__all_eight__0.1-1PeV.json",
+   "assumed_flux": "sequence_n_pi_mud",
+   "telescopes": "all_eight",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "sequence_n_pi_mud__all_eight__1-10PeV.json",
+   "assumed_flux": "sequence_n_pi_mud",
+   "telescopes": "all_eight",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "sequence_n_pi_mud_sharp__icecube_km3net_gvd__1-10TeV.json",
+   "assumed_flux": "sequence_n_pi_mud_sharp",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "sequence_n_pi_mud_sharp__icecube_km3net_gvd__10-100TeV.json",
+   "assumed_flux": "sequence_n_pi_mud_sharp",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "sequence_n_pi_mud_sharp__icecube_km3net_gvd__0.1-1PeV.json",
+   "assumed_flux": "sequence_n_pi_mud_sharp",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "sequence_n_pi_mud_sharp__icecube_km3net_gvd__1-10PeV.json",
+   "assumed_flux": "sequence_n_pi_mud_sharp",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "sequence_n_pi_mud_sharp__icecube_km3net_gvd_pone_gen2__1-10TeV.json",
+   "assumed_flux": "sequence_n_pi_mud_sharp",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "sequence_n_pi_mud_sharp__icecube_km3net_gvd_pone_gen2__10-100TeV.json",
+   "assumed_flux": "sequence_n_pi_mud_sharp",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "sequence_n_pi_mud_sharp__icecube_km3net_gvd_pone_gen2__0.1-1PeV.json",
+   "assumed_flux": "sequence_n_pi_mud_sharp",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "sequence_n_pi_mud_sharp__icecube_km3net_gvd_pone_gen2__1-10PeV.json",
+   "assumed_flux": "sequence_n_pi_mud_sharp",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "sequence_n_pi_mud_sharp__all_eight__1-10TeV.json",
+   "assumed_flux": "sequence_n_pi_mud_sharp",
+   "telescopes": "all_eight",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "sequence_n_pi_mud_sharp__all_eight__10-100TeV.json",
+   "assumed_flux": "sequence_n_pi_mud_sharp",
+   "telescopes": "all_eight",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "sequence_n_pi_mud_sharp__all_eight__0.1-1PeV.json",
+   "assumed_flux": "sequence_n_pi_mud_sharp",
+   "telescopes": "all_eight",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "sequence_n_pi_mud_sharp__all_eight__1-10PeV.json",
+   "assumed_flux": "sequence_n_pi_mud_sharp",
+   "telescopes": "all_eight",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "sequence_pi_charm__icecube_km3net_gvd__1-10TeV.json",
+   "assumed_flux": "sequence_pi_charm",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "sequence_pi_charm__icecube_km3net_gvd__10-100TeV.json",
+   "assumed_flux": "sequence_pi_charm",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "sequence_pi_charm__icecube_km3net_gvd__0.1-1PeV.json",
+   "assumed_flux": "sequence_pi_charm",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "sequence_pi_charm__icecube_km3net_gvd__1-10PeV.json",
+   "assumed_flux": "sequence_pi_charm",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "sequence_pi_charm__icecube_km3net_gvd_pone_gen2__1-10TeV.json",
+   "assumed_flux": "sequence_pi_charm",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "sequence_pi_charm__icecube_km3net_gvd_pone_gen2__10-100TeV.json",
+   "assumed_flux": "sequence_pi_charm",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "sequence_pi_charm__icecube_km3net_gvd_pone_gen2__0.1-1PeV.json",
+   "assumed_flux": "sequence_pi_charm",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "sequence_pi_charm__icecube_km3net_gvd_pone_gen2__1-10PeV.json",
+   "assumed_flux": "sequence_pi_charm",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "sequence_pi_charm__all_eight__1-10TeV.json",
+   "assumed_flux": "sequence_pi_charm",
+   "telescopes": "all_eight",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "sequence_pi_charm__all_eight__10-100TeV.json",
+   "assumed_flux": "sequence_pi_charm",
+   "telescopes": "all_eight",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "sequence_pi_charm__all_eight__0.1-1PeV.json",
+   "assumed_flux": "sequence_pi_charm",
+   "telescopes": "all_eight",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "sequence_pi_charm__all_eight__1-10PeV.json",
+   "assumed_flux": "sequence_pi_charm",
+   "telescopes": "all_eight",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "pion_decay_plus_charm__icecube_km3net_gvd__1-10TeV.json",
+   "assumed_flux": "pion_decay_plus_charm",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "pion_decay_plus_charm__icecube_km3net_gvd__10-100TeV.json",
+   "assumed_flux": "pion_decay_plus_charm",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "pion_decay_plus_charm__icecube_km3net_gvd__0.1-1PeV.json",
+   "assumed_flux": "pion_decay_plus_charm",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "pion_decay_plus_charm__icecube_km3net_gvd__1-10PeV.json",
+   "assumed_flux": "pion_decay_plus_charm",
+   "telescopes": "icecube_km3net_gvd",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "pion_decay_plus_charm__icecube_km3net_gvd_pone_gen2__1-10TeV.json",
+   "assumed_flux": "pion_decay_plus_charm",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "pion_decay_plus_charm__icecube_km3net_gvd_pone_gen2__10-100TeV.json",
+   "assumed_flux": "pion_decay_plus_charm",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "pion_decay_plus_charm__icecube_km3net_gvd_pone_gen2__0.1-1PeV.json",
+   "assumed_flux": "pion_decay_plus_charm",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "pion_decay_plus_charm__icecube_km3net_gvd_pone_gen2__1-10PeV.json",
+   "assumed_flux": "pion_decay_plus_charm",
+   "telescopes": "icecube_km3net_gvd_pone_gen2",
+   "decade": "1-10 PeV"
+  },
+  {
+   "file": "pion_decay_plus_charm__all_eight__1-10TeV.json",
+   "assumed_flux": "pion_decay_plus_charm",
+   "telescopes": "all_eight",
+   "decade": "1-10 TeV"
+  },
+  {
+   "file": "pion_decay_plus_charm__all_eight__10-100TeV.json",
+   "assumed_flux": "pion_decay_plus_charm",
+   "telescopes": "all_eight",
+   "decade": "10-100 TeV"
+  },
+  {
+   "file": "pion_decay_plus_charm__all_eight__0.1-1PeV.json",
+   "assumed_flux": "pion_decay_plus_charm",
+   "telescopes": "all_eight",
+   "decade": "0.1-1 PeV"
+  },
+  {
+   "file": "pion_decay_plus_charm__all_eight__1-10PeV.json",
+   "assumed_flux": "pion_decay_plus_charm",
+   "telescopes": "all_eight",
+   "decade": "1-10 PeV"
+  }
+ ]
+}
